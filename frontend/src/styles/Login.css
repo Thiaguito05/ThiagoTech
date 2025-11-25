@@ -1,0 +1,81 @@
+/* Fondo global */
+.login-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0a0f14, #020405 80%);
+  padding: 20px;
+}
+
+/* Caja del login */
+.login-box {
+  background: rgba(15, 17, 22, 0.8);
+  padding: 40px;
+  border-radius: 16px;
+  width: 420px;
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  animation: fadeIn 0.5s ease;
+}
+
+/* Título */
+.login-title {
+  color: #00ffd0;
+  margin-bottom: 6px;
+  font-size: 26px;
+  text-shadow: 0 0 8px rgba(0, 255, 200, 0.3);
+}
+
+/* Subtítulo */
+.login-subtitle {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Formulario */
+.login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #0f1217;
+  color: white;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.login-form input:focus {
+  border-color: #00ffd0;
+  box-shadow: 0 0 10px #00ffd0;
+}
+
+/* Botón */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #00d0ff, #00ff9d);
+  color: black;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffbb;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
